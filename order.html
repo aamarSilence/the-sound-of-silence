@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Complete your The Sound of Silence order.">
+  <title>Complete Your Order — The Sound of Silence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="order">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="The Sound of Silence">
+      <img src="assets/logo.jpg" alt="The Sound of Silence">
+      <span>THE SOUND<br>OF SILENCE</span>
+    </a>
+    <div class="header-actions">
+      <div class="language-switch" aria-label="Language">
+        <button type="button" data-lang="ar" class="lang-btn active">AR</button>
+        <button type="button" data-lang="fr" class="lang-btn">FR</button>
+      </div>
+      <a class="header-cta back-link" href="index.html" data-i18n="backToProduct">العودة للمنتج</a>
+    </div>
+  </header>
+
+  <main class="order-page section-wrap">
+    <div class="order-page-heading">
+      <p class="eyebrow">YOUR ORDER / 001</p>
+      <h1 data-i18n-html="checkoutTitle">خطوة واحدة<br><em>تفصلك عن طلبك.</em></h1>
+      <p data-i18n="checkoutIntro">أدخل معلوماتك بدقة حتى يصلك الطقم إلى العنوان الصحيح.</p>
+    </div>
+
+    <div class="checkout-grid">
+      <form id="orderForm" class="order-card">
+        <div class="form-top">
+          <div><p class="eyebrow">DETAILS</p><h2 data-i18n="personalInfo">معلومات التوصيل</h2></div>
+          <span class="step">02 / 02</span>
+        </div>
+        <div class="field-grid">
+          <label class="field"><span data-i18n="firstName">الاسم الشخصي *</span><input name="firstName" type="text" autocomplete="given-name" required maxlength="60" placeholder="الاسم"></label>
+          <label class="field"><span data-i18n="lastName">النسب *</span><input name="lastName" type="text" autocomplete="family-name" required maxlength="60" placeholder="النسب"></label>
+        </div>
+        <label class="field"><span data-i18n="phone">رقم الهاتف *</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required maxlength="20" placeholder="+212 6XX XX XX XX"></label>
+        <label class="field"><span data-i18n="city">المدينة *</span><input name="city" id="cityInput" type="text" autocomplete="address-level2" required maxlength="80" placeholder="مراكش / Marrakech"></label>
+        <p class="field-help" data-i18n="cityHelp">اكتب اسم المدينة. التوصيل إلى مراكش 20 درهماً، وإلى باقي المدن 35 درهماً.</p>
+        <label class="field"><span data-i18n="address">العنوان بالتفصيل *</span><textarea name="address" rows="4" autocomplete="street-address" required maxlength="250" placeholder="الحي، الشارع، رقم المنزل، علامة قريبة..."></textarea></label>
+        <div class="summary">
+          <div><span data-i18n="itemsPrice">ثمن المنتجات</span><strong id="subtotal">300 DH</strong></div>
+          <div><span data-i18n="delivery">التوصيل</span><strong id="delivery">20 DH</strong></div>
+          <div class="total"><span data-i18n="grandTotal">المجموع الإجمالي</span><strong id="total">320 DH</strong></div>
+          <p id="deliveryNote">التوصيل إلى مراكش: 20 درهماً</p>
+        </div>
+        <button class="button button-light submit-button" type="submit" data-i18n="sendWhatsApp">إرسال الطلب عبر واتساب ↗</button>
+        <p class="form-footnote" data-i18n="whatsappNote">سيتم فتح واتساب برسالة جاهزة. راجعها ثم اضغط إرسال لإتمام الطلب.</p>
+        <p id="formError" class="form-error" role="alert"></p>
+      </form>
+
+      <aside class="order-summary-card">
+        <p class="eyebrow">ORDER SUMMARY</p>
+        <h2 data-i18n="yourSelection">اختياراتك</h2>
+        <img id="summaryImage" src="assets/hoodie-printed.jpg" alt="Selected outfit">
+        <div class="summary-product-name" data-i18n="setName">Oversized Hoodie &amp; Baggy Pants</div>
+        <dl class="selection-summary">
+          <div><dt data-i18n="design">التصميم</dt><dd id="summaryDesign">مزخرف</dd></div>
+          <div><dt data-i18n="hoodieSize">مقاس الهودي</dt><dd id="summaryHoodieSize">S</dd></div>
+          <div><dt data-i18n="pantsWaist">مقاس خصر البنطال</dt><dd id="summaryPantsWaist">30</dd></div>
+          <div><dt data-i18n="quantity">الكمية</dt><dd id="summaryQuantity">1</dd></div>
+          <div><dt data-i18n="unitPrice">سعر القطعة</dt><dd>300 DH</dd></div>
+        </dl>
+        <a class="text-link edit-selection" href="index.html" data-i18n="editSelection">تعديل الاختيارات ←</a>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <a class="footer-brand" href="index.html">THE SOUND OF SILENCE</a>
+    <p data-i18n="footerLine">Minimalist Streetwear · Morocco</p>
+    <small>© <span id="year"></span> The Sound of Silence</small>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

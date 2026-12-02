@@ -1,28 +1,22 @@
-# The Sound of Silence — Landing Page
+# The Sound of Silence — Two-page storefront
 
-موقع ثابت جاهز للنشر على GitHub Pages.
+Static bilingual storefront (Arabic / French), ready for GitHub Pages.
 
-## الملفات
-- `index.html` — الصفحة الرئيسية.
-- `style.css` — التصميم المتجاوب للهاتف والحاسوب.
-- `script.js` — معرض الصور، الكمية، حساب التوصيل، وتجهيز رسالة واتساب.
-- `assets/` — الصور التي زودتني بها.
+## Pages
+- `index.html` — product presentation, gallery, size selection, quantity and order CTA.
+- `order.html` — customer details, delivery calculation and WhatsApp order handoff.
 
-## النشر على GitHub Pages
-1. أنشئ مستودعاً جديداً على GitHub.
-2. ارفع جميع محتويات هذا المجلد (وليس ملف ZIP نفسه فقط).
-3. افتح Settings ثم Pages.
-4. اختر Deploy from a branch، ثم `main` و`/ (root)`، ثم Save.
-5. انتظر حتى يظهر رابط الموقع.
+## Product assets
+All supplied product views, logo and transparent lily introduction are kept in `assets/`.
 
-## إعدادات الطلب الحالية
-- السعر: 300 درهم للقطعة.
-- مراكش: 20 درهماً للتوصيل.
-- باقي المدن: 35 درهماً للتوصيل.
-- الكمية: من 1 إلى 3 قطع.
-- واتساب: +212 775-700990.
+## Order settings
+- Product set: 300 MAD per set.
+- Quantity: 1–3 sets.
+- Delivery: Marrakech 20 MAD; other cities 35 MAD.
+- WhatsApp: +212 775 700 990.
 
-## ملاحظات قبل الإطلاق
-- صور المنتج الحالية هي الصور المرسلة في المحادثة، وكل صورة تعرض الأمام والخلف معاً.
-- قسم Instagram يحتوي على رابط مباشر للريل. عرض الفيديو داخل الصفحة يعتمد على سماح Instagram بالتضمين.
-- لا توجد بوابة دفع إلكتروني؛ الطلب يُرسل إلى واتساب ليتم تأكيده يدوياً.
+## Sizing note
+The displayed reference chart uses general body-measurement guidance from ASOS men's size references. It is not a measured specification of this particular garment. The actual hoodie and trouser measurements must be taken from the supplier's physical sample before presenting them as exact product measurements. UNIQLO's measurement guidance likewise distinguishes body measurements from finished-garment measurements and notes that fit/design affect garment dimensions.
+
+## Publish
+Commit and push the contents of this folder to the repository root (`main` branch). GitHub Pages should publish from `main` / `/ (root)`.
