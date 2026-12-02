@@ -10,8 +10,8 @@
 
   const translations = {
     ar: {
-      skipIntro:"تجاوز المقدمة", orderNow:"اطلب الآن", discover:"اكتشف القطعة", heroTitle:"دع أسلوبك<br><em>يتحدث بصمت.</em>",
-      heroIntro:"بساطة في التفاصيل، حضور لا يحتاج إلى ضجيج. اكتشف أول قطعة من The Sound of Silence.",
+      skipIntro:"تجاوز المقدمة", orderNow:"اطلبي الآن", discover:"اكتشفي تفاصيل الطقم", heroTitle:"اختاري أناقتك",
+      heroIntro:"اكتشفي تفاصيل الطقم واختاري الإطلالة التي تعبّر عنك.",
       productHeading:"قطعة تعبّر عنك.", productSubheading:"تصميم هادئ. تفاصيل مختارة.",
       printedFront:"مزخرف · أمام", printedBack:"مزخرف · خلف", plainFront:"سادة · أمام", plainBack:"سادة · خلف",
       galleryHint:"اضغط على الصور الصغيرة لمشاهدة تفاصيل التصميم.",
@@ -36,8 +36,8 @@
       errorMissing:"يرجى إكمال جميع المعلومات المطلوبة.", errorCity:"يرجى كتابة اسم المدينة."
     },
     fr: {
-      skipIntro:"Passer l’introduction", orderNow:"Commander", discover:"Découvrir l’ensemble", heroTitle:"Votre style<br><em>parle en silence.</em>",
-      heroIntro:"La simplicité dans les détails, une présence sans bruit. Découvrez la première pièce de The Sound of Silence.",
+      skipIntro:"Passer l’introduction", orderNow:"Commandez maintenant", discover:"Découvrez les détails de l’ensemble", heroTitle:"Choisissez votre élégance",
+      heroIntro:"Découvrez les détails de l’ensemble et choisissez le style qui vous ressemble.",
       productHeading:"Une pièce qui vous ressemble.", productSubheading:"Un design sobre. Des détails choisis.",
       printedFront:"Imprimé · Avant", printedBack:"Imprimé · Dos", plainFront:"Uni · Avant", plainBack:"Uni · Dos",
       galleryHint:"Touchez les petites images pour découvrir les détails.",

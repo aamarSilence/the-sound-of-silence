@@ -259,3 +259,84 @@ body.site-ready .site-content{opacity:1;visibility:visible;transform:none}
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+
+
+/* FINAL BRAND COLOR IDENTITY — THE SOUND OF SILENCE
+   Color-only overrides; preserve existing layout, sizing, images and interactions. */
+:root{
+  --bg:#EAD8C8;
+  --panel:#F6E5E8;
+  --panel-2:#F1DDE1;
+  --line:#D8B9B9;
+  --text:#702638;
+  --muted:#87505B;
+  --rose:#702638;
+  --rose-soft:#8B3B4D;
+  --white:#FFF9F2;
+  --shadow:0 18px 48px rgba(112,38,56,.12);
+}
+html,body{background:#EAD8C8;color:#702638}
+.site-header{background:rgba(234,216,200,.96);border-bottom-color:rgba(112,38,56,.16)}
+.brand span,.footer-brand{color:#702638}
+.language-switch{border-color:#D8B9B9;background:#F6E5E8}
+.lang-btn{color:#87505B}
+.lang-btn.active{background:#702638;color:#FFF9F2}
+.header-cta,.button-light{background:#702638;color:#FFF9F2}
+.header-cta:hover,.button-light:hover{background:#8B3B4D;color:#FFF9F2}
+.eyebrow,.eyebrow span,.hero h1 em,.order-page-heading h1 em,.instagram-copy h2 em,
+.brand-statement h2 em,.reel-open-link,.footer>a:not(.footer-brand),.size-guide-link{color:#702638}
+.hero-intro,.product-description,.muted-heading,.gallery-hint,.availability,
+.quantity-block small,.secure-note,.brand-statement>p:not(.eyebrow),
+.instagram-copy>p:not(.eyebrow),.footer,.footer small,.order-page-heading>p:last-child,
+.field-help,.form-footnote,.size-note,.size-source{color:#87505B}
+.text-link{color:#702638;border-bottom-color:#B98B91}
+.button-outline{border-color:#A66F79;color:#702638;background:transparent}
+.button-outline:hover{border-color:#702638;background:rgba(112,38,56,.07)}
+.hero-note{color:#87505B}
+.note-line{background:#702638}
+.hero-emblem:before{background:radial-gradient(ellipse,rgba(112,38,56,.12),transparent 68%)}
+.product-section{border-top-color:rgba(112,38,56,.15)}
+.main-image-frame,.thumb img,.order-summary-card>img{background:#E7DDE0}
+.image-tag{background:rgba(112,38,56,.92);color:#FFF9F2}
+.thumb{border-color:#D8B9B9;background:#F6E5E8;color:#702638}
+.thumb.active{border-color:#702638;box-shadow:0 0 0 1px #702638}
+.price-row,.quantity-block,.summary-mini,.selection-summary{border-color:#D8B9B9}
+.price small{color:#87505B}
+.selection-block label,.selection-label{color:#702638}
+.select-control,.field input,.field textarea{background:#F6E5E8;border:1px solid #D8B9B9;color:#702638}
+.select-control:focus,.field input:focus,.field textarea:focus{border-color:#702638;box-shadow:0 0 0 2px rgba(112,38,56,.12)}
+.field input::placeholder,.field textarea::placeholder{color:#A77B83}
+.quantity-control{border-color:#D8B9B9;background:#F6E5E8}
+.quantity-control button{color:#702638}
+.summary-mini{color:#87505B}
+.summary-mini strong{color:#702638}
+.brand-statement{background:#F6E5E8;border-block-color:rgba(112,38,56,.14)}
+.brand-statement>p:not(.eyebrow){color:#87505B}
+.statement-mark{color:#8B3B4D}
+.reel-frame{background:#F6E5E8;border-color:#D8B9B9}
+.reel-frame iframe{background:#F1DDE1}
+.footer{border-top-color:rgba(112,38,56,.16)}
+.whatsapp-float{background:#702638;color:#FFF9F2}
+.order-card,.order-summary-card{background:#F6E5E8;border-color:#D8B9B9}
+.form-top{border-bottom-color:#D8B9B9}
+.step{color:#702638}
+.field>span{color:#702638}
+.summary{background:#EAD8C8;border-color:#D8B9B9}
+.summary>div{color:#87505B}
+.summary strong,.summary .total{color:#702638}
+.summary .total{border-top-color:#D8B9B9}
+.summary .total strong{color:#702638}
+.summary>p{color:#87505B}
+.form-error{color:#9C3048}
+.selection-summary dt{color:#87505B}
+.selection-summary dd{color:#702638}
+.size-dialog{background:#F6E5E8;color:#702638;border-color:#D8B9B9}
+.size-dialog::backdrop{background:rgba(112,38,56,.32)}
+.dialog-close{border-color:#D8B9B9;color:#702638}
+.size-dialog th,.size-dialog td{border-color:#D8B9B9}
+.size-dialog th{background:#EAD8C8;color:#702638}
+.size-dialog td{color:#702638}
+.intro-screen{background:#EAD8C8}
+.intro-glow{background:radial-gradient(circle,rgba(112,38,56,.14),transparent 68%)}
+.intro-caption{color:#702638}
+.intro-skip{border-color:#D8B9B9;background:rgba(246,229,232,.88);color:#702638}
