@@ -63,8 +63,8 @@
     }
   };
 
-  let language = localStorage.getItem(LANG_KEY) || "ar";
-  if (!translations[language]) language = "ar";
+  let language = localStorage.getItem(LANG_KEY) || "fr";
+  if (!translations[language]) language = "fr";
 
   function applyLanguage(nextLanguage) {
     language = translations[nextLanguage] ? nextLanguage : "ar";
